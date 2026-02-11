@@ -1,8 +1,8 @@
 class Gw < Formula
   desc "Git worktree manager"
   homepage "https://github.com/akrivka/gw"
-  url "https://github.com/akrivka/gw/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "f1f22c5d392fcd2ed020d18de7b8ee7f2b9d66bbd386ee07a5afb927c45debae"
+  url "https://github.com/akrivka/gw/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "05610630d4a9c2b1fcc972684ed940a85607aeb632785cb27f6bd1d9548f7642"
   license "MIT"
 
   depends_on "rust" => :build
@@ -12,6 +12,6 @@ class Gw < Formula
   end
 
   test do
-    assert_match "Git worktree manager", shell_output("#{bin}/gw --help")
+    assert_match "Interactive git worktree manager", shell_output("#{bin}/gw --help")
   end
 end
